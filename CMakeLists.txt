@@ -1,0 +1,9 @@
+cmake_minimum_required(VERSION 4.0)
+project(FinalProject)
+
+set(CMAKE_CXX_STANDARD 20)
+add_executable(FinalProject
+        BookList.cpp
+        BookList.h
+        main.cpp
+        main.h)
